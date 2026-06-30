@@ -1,0 +1,40 @@
+canonical_identifier: bkk:krp/KR5a0136/ZTDZ/v1
+canonical_location: https://kanripo.org/bkk/KR5a0136/ZTDZ/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 崔公入藥鏡註解
+  date: '2015-08-28 23:38:05.974456'
+  source:
+    repository: kanripo
+    path: KR5a0136
+  image_base_urls:
+    SJB: http://img.kanripo.org/daoist/ztdz/
+    CK-KZ: http://img.kanripo.org/daoist/dzjy/CK-KZ/
+    YP-C: http://img.kanripo.org/daoist/dzjy/JY-C/
+    HFL: http://img.kanripo.org/daoist/ztdz/
+    WYG: http://img.kanripo.org/general/skqs/wyg/
+  edition:
+    short: ZTDZ
+    label: 【正統道藏・三家本】
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 0, filename: KR5a0136_000-ZTDZ.yaml, hash: 'sha256:7445e9d2908a83df8fe9523c50c2777b97f18c61a97ed87c16ed8d869b2c82cb'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR5a0136_000-ZTDZ.markers.yaml, hash: 'sha256:fabf04f9f726e52282427921012dcc8987bb55d881ef33b49611fd84282a2e98'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR5a0136_SJB_000-020881a
+    span:
+    - body
+    - 0
+    - 5022
+  label: juan 000
+  type: section
+  level: 1
+hash: sha256:34c8955c270a81816f326ee6982b759b0f73d3ac6db4ded4ec1ecaa3b77f9a37

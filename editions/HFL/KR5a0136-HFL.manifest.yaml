@@ -1,0 +1,40 @@
+canonical_identifier: bkk:krp/KR5a0136/HFL/v1
+canonical_location: https://kanripo.org/bkk/KR5a0136/HFL/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 崔公入藥鏡註解
+  date: '2015-08-28 23:38:05.974456'
+  source:
+    repository: kanripo
+    path: KR5a0136
+  image_base_urls:
+    SJB: http://img.kanripo.org/daoist/ztdz/
+    CK-KZ: http://img.kanripo.org/daoist/dzjy/CK-KZ/
+    YP-C: http://img.kanripo.org/daoist/dzjy/JY-C/
+    HFL: http://img.kanripo.org/daoist/ztdz/
+    WYG: http://img.kanripo.org/general/skqs/wyg/
+  edition:
+    short: HFL
+    label: 【正統道藏・涵芬樓版】
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 0, filename: KR5a0136_000-HFL.yaml, hash: 'sha256:e7cbe654e29c86754b3dbe14ae586b735feeec3631a7e28e0f5aad4dc6cbc823'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR5a0136_000-HFL.markers.yaml, hash: 'sha256:22e1ccfea921b903480def769185abe38c5e68d9c3eaead5b34ac932ed33a421'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR5a0136_HFL_000-001a
+    span:
+    - body
+    - 0
+    - 5022
+  label: juan 000
+  type: section
+  level: 1
+hash: sha256:342a07541b9d9c7b8bc455162c18403cfee88913b870cd2daa09805f4c0a2206
